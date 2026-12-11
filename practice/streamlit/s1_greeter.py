@@ -1,12 +1,4 @@
-"""
-🟢 EASY · Exercise S1: Greeter
-Task: a name box + a language dropdown (English / Tamil / Hindi).
-      The button shows a greeting in the chosen language.
+import streamlit as st
 
-1. TYPE the code from 03-PRACTICE.md, Exercise S1, below this box. Typing it (not pasting) is how you learn.
-2. Run it (terminal in the practice/streamlit folder):
-       streamlit run s1_greeter.py
-3. "Your turn": make the change from the guide, so this file shows YOUR work.
-4. Push your practice (see the end of 03-PRACTICE.md).
-"""
-# Type the code from the guide here (start with: import streamlit as st).
+st.title("💪 BMI Calculator")
+st.write("Find out your Body Mass Index in seconds.")
